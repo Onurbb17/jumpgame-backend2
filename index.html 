@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<script>window.customerId = {{ customer.id | json }};</script>
+<head>
+  <meta charset="UTF-8">
+  <title>Jump Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>Jump Game</h1>
+    <canvas id="gameCanvas" width="320" height="480"></canvas>
+    <div class="score">Skor: <span id="scoreValue">0</span></div>
+    <button id="startBtn">Oyuna Başla</button>
+    <button id="retryBtn" style="display:none;">Tekrar Oyna</button>
+    <div id="gameOver" style="display:none;">
+      <h2>Oyun Bitti!</h2>
+      <div>Skorun: <span id="finalScore"></span></div>
+      <div id="couponArea"></div>
+    </div>
+    <h2>Skor Tablosu</h2>
+    <ol id="leaderboard"></ol>
+  </div>
+  <audio id="jumpSound" src="assets/jump.mp3" preload="auto"></audio>
+  <audio id="gameOverSound" src="assets/gameover.mp3" preload="auto"></audio>
+  <script src="game.js"></script>
+  <script src="leaderboard.js"></script>
+  <script src="api.js"></script>
+</body>
+</html>
